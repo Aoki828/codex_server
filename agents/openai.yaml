@@ -1,0 +1,4 @@
+interface:
+  display_name: "PGSVC Server Runner"
+  short_description: "Run PGSVC code on the configured remote GPU server."
+  default_prompt: "Use the PGSVC server runner workflow to upload local code to the remote server, activate the saved environment, run the requested PGSVC experiment, and report logs/artifacts."
